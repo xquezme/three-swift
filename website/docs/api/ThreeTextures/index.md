@@ -23,6 +23,7 @@ Public API reference for `ThreeTextures`. Texture models and native image, canva
 - [`DepthTexture`](DepthTexture.md) — Creates a texture that stores the depth information of a rendering.
 - [`ExternalTexture`](ExternalTexture.md) — A texture created externally with the same renderer context.
 - [`FramebufferTexture`](FramebufferTexture.md) — A texture that receives pixels copied from the current framebuffer.
+- [`HTMLTexture`](HTMLTexture.md) — Creates a texture from a two-dimensional canvas element.
 - [`ImageDimensions`](ImageDimensions.md) — The pixel dimensions of an image source.
 - [`ImageSource`](ImageSource.md) — A native image that can back a texture.
 - [`ImageUtils`](ImageUtils.md) — Utility helpers for native image sources.
@@ -48,5 +49,6 @@ Public API reference for `ThreeTextures`. Texture models and native image, canva
 - `NotEqualCompare` (let) — Passes when the incoming depth is not equal to the stored depth.
 - `contain` (func) — Scales the texture as large as possible within its surface without cropping or stretching.
 - `cover` (func) — Scales the texture to the smallest possible size to fill the surface without empty space.
+- `createCanvasElement` (func) — Creates a two-dimensional canvas element for texture and image utilities.
 - `fill` (func) — Configures the texture to the default identity transformation.
 - `getByteLength` (func) — Determines how many bytes are needed to represent a texture with the given dimensions, format, and type.

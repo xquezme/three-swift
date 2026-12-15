@@ -17,10 +17,10 @@ These public coverage documents track how ThreeSwift maps the three.js r187 docu
 Counts for the current r187 snapshot:
 
 - Documentation pages: **836** rows (all `docs/pages/*.html.md` entries; the rendered `.html` mirrors are duplicates and are not counted).
-  - `ported`: 334
-  - `partial`: 19
-  - `planned`: 434
-  - `not applicable`: 49
+  - `ported`: 338
+  - `partial`: 18
+  - `planned`: 432
+  - `not applicable`: 48
 - Upstream test files: **269** rows (all `test/unit/**/*.tests.js` files: 244 under `src`, 24 under `addons`, 1 under `tsl`).
   - `migrated`: 200
   - `partially migrated`: 5

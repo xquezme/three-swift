@@ -44,9 +44,13 @@ Public API reference for `ThreeRenderMetal`. Metal renderer, shadow maps, render
 - [`OffscreenMetalCanvas`](OffscreenMetalCanvas.md) — A headless render canvas backed by a 2D Metal texture.
 - [`PMREMGenerator`](PMREMGenerator.md) — Generates prefiltered mipmapped radiance environment maps for image-based lighting.
 - [`PlatformMetalView`](PlatformMetalView.md) — A MetalKit view configured for ThreeSwift rendering, lifecycle-aware frame pacing, and input events.
+- [`ShaderChunk`](ShaderChunk.md) — Registry of shader chunks matching the three.js ShaderChunk namespace.
+- [`ShaderLib`](ShaderLib.md) — Built-in shader definitions matching the three.js ShaderLib namespace.
 - [`ShadowMapConfig`](ShadowMapConfig.md) — Shadow map configuration mirroring the three.js renderer.shadowMap object.
 - [`ShadowMapType`](ShadowMapType.md) — The filtering algorithm used when sampling shadow maps.
 - [`ToneMapping`](ToneMapping.md) — The tone mapping operator applied to rendered output.
+- [`WebGLCubeRenderTarget`](WebGLCubeRenderTarget.md) — A cube render target compatible with the three.js WebGLCubeRenderTarget surface.
+- [`WebGLUtils`](WebGLUtils.md) — Native Metal replacement for the WebGL type and format conversion helper.
 
 ## Top-level Declarations
 

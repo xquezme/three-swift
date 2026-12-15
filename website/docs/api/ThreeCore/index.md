@@ -13,6 +13,7 @@ Public API reference for `ThreeCore`. Core primitives, scene-graph base classes,
 - [`BufferAttribute`](BufferAttribute.md) — Stores typed array data for a geometry attribute, such as vertex positions,
 - [`Cache`](Cache.md) — A global caching system used by loaders.
 - [`Clock`](Clock.md) — A clock that tracks elapsed time and frame deltas in seconds.
+- [`ConsoleFunction`](ConsoleFunction.md) — A custom console sink receiving a method name and a formatted message.
 - [`Controls`](Controls.md) — Abstract base class for controls.
 - [`Event`](Event.md) — An event dispatched through EventDispatcher.
 - [`EventDispatcher`](EventDispatcher.md) — A base class that allows event objects to be dispatched on objects.
@@ -53,8 +54,13 @@ Public API reference for `ThreeCore`. Core primitives, scene-graph base classes,
 - [`Uniform`](Uniform.md) — A global shader uniform value.
 - [`UniformValue`](UniformValue.md) — A value that can be cloned when a Uniform is cloned.
 - [`UniformsGroup`](UniformsGroup.md) — A group of uniforms that the renderer processes as a single uniform block.
+- [`UniformsLib`](UniformsLib.md) — Shared uniform definitions used by three.js built-in shader programs.
+- [`UniformsUtils`](UniformsUtils.md) — Utilities for cloning and merging shader uniform definitions.
 - [`UpdateRange`](UpdateRange.md) — A range of components to update on the GPU.
 - [`Usage`](Usage.md) — The intended usage pattern of a GPU data store.
+- [`WebGL3DRenderTarget`](WebGL3DRenderTarget.md) — Compatibility alias for 3D render targets created by the WebGL renderer in three.js.
+- [`WebGLArrayRenderTarget`](WebGLArrayRenderTarget.md) — A render target backed by array texture storage.
+- [`WebGLRenderTarget`](WebGLRenderTarget.md) — Compatibility alias for render targets created by the WebGL renderer in three.js.
 
 ## Top-level Declarations
 
@@ -112,4 +118,10 @@ Public API reference for `ThreeCore`. Core primitives, scene-graph base classes,
 - `UnsignedShortType` (let) — Unsigned 16-bit integer component type.
 - `arrayMax` (func) — Returns the largest value in a numeric array, or negative infinity when empty.
 - `arrayMin` (func) — Returns the smallest value in a numeric array, or positive infinity when empty.
+- `error` (func) — Writes an error through the configured console function.
+- `getConsoleFunction` (func) — Returns the custom console function, if one is installed.
 - `getTypedArray` (func) — Creates a typed array for a JavaScript constructor name and backing byte buffer.
+- `log` (func) — Writes a log message through the configured console function.
+- `setConsoleFunction` (func) — Installs a custom console function used by log, warn, error, and warnOnce.
+- `warn` (func) — Writes a warning through the configured console function.
+- `warnOnce` (func) — Writes a warning once per unique message.

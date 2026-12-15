@@ -48,6 +48,11 @@ Public API reference for `ThreeObjects`. Scene graph objects, cameras, lights, i
 - [`SpotLightShadow`](SpotLightShadow.md) — The shadow configuration of spot lights.
 - [`Sprite`](Sprite.md) — A plane that always faces the camera, usually with a partially transparent texture.
 - [`StereoCamera`](StereoCamera.md) — A camera that renders with two perspective cameras for stereoscopic output.
+- [`WebXRController`](WebXRController.md) — A controller with target-ray, grip, and hand coordinate spaces.
+- [`WebXRControllerSpace`](WebXRControllerSpace.md) — A group representing one coordinate space of an XR controller.
+- [`WebXRInputSource`](WebXRInputSource.md) — A typed XR input source consumed by WebXRController.
+- [`WebXRInputState`](WebXRInputState.md) — Input state attached to a hand controller space.
+- [`WebXRPose`](WebXRPose.md) — A pose for an XR controller space or hand joint.
 
 ## Top-level Declarations
 

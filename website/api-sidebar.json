@@ -259,6 +259,11 @@
       },
       {
         "type": "doc",
+        "id": "api/ThreeCore/ConsoleFunction",
+        "label": "ConsoleFunction"
+      },
+      {
+        "type": "doc",
         "id": "api/ThreeCore/Controls",
         "label": "Controls"
       },
@@ -459,6 +464,16 @@
       },
       {
         "type": "doc",
+        "id": "api/ThreeCore/UniformsLib",
+        "label": "UniformsLib"
+      },
+      {
+        "type": "doc",
+        "id": "api/ThreeCore/UniformsUtils",
+        "label": "UniformsUtils"
+      },
+      {
+        "type": "doc",
         "id": "api/ThreeCore/UpdateRange",
         "label": "UpdateRange"
       },
@@ -466,6 +481,21 @@
         "type": "doc",
         "id": "api/ThreeCore/Usage",
         "label": "Usage"
+      },
+      {
+        "type": "doc",
+        "id": "api/ThreeCore/WebGL3DRenderTarget",
+        "label": "WebGL3DRenderTarget"
+      },
+      {
+        "type": "doc",
+        "id": "api/ThreeCore/WebGLArrayRenderTarget",
+        "label": "WebGLArrayRenderTarget"
+      },
+      {
+        "type": "doc",
+        "id": "api/ThreeCore/WebGLRenderTarget",
+        "label": "WebGLRenderTarget"
       }
     ]
   },
@@ -551,6 +581,11 @@
         "type": "doc",
         "id": "api/ThreeTextures/FramebufferTexture",
         "label": "FramebufferTexture"
+      },
+      {
+        "type": "doc",
+        "id": "api/ThreeTextures/HTMLTexture",
+        "label": "HTMLTexture"
       },
       {
         "type": "doc",
@@ -1656,6 +1691,31 @@
         "type": "doc",
         "id": "api/ThreeObjects/StereoCamera",
         "label": "StereoCamera"
+      },
+      {
+        "type": "doc",
+        "id": "api/ThreeObjects/WebXRController",
+        "label": "WebXRController"
+      },
+      {
+        "type": "doc",
+        "id": "api/ThreeObjects/WebXRControllerSpace",
+        "label": "WebXRControllerSpace"
+      },
+      {
+        "type": "doc",
+        "id": "api/ThreeObjects/WebXRInputSource",
+        "label": "WebXRInputSource"
+      },
+      {
+        "type": "doc",
+        "id": "api/ThreeObjects/WebXRInputState",
+        "label": "WebXRInputState"
+      },
+      {
+        "type": "doc",
+        "id": "api/ThreeObjects/WebXRPose",
+        "label": "WebXRPose"
       }
     ]
   },
@@ -2209,6 +2269,16 @@
       },
       {
         "type": "doc",
+        "id": "api/ThreeRenderMetal/ShaderChunk",
+        "label": "ShaderChunk"
+      },
+      {
+        "type": "doc",
+        "id": "api/ThreeRenderMetal/ShaderLib",
+        "label": "ShaderLib"
+      },
+      {
+        "type": "doc",
         "id": "api/ThreeRenderMetal/ShadowMapConfig",
         "label": "ShadowMapConfig"
       },
@@ -2221,6 +2291,16 @@
         "type": "doc",
         "id": "api/ThreeRenderMetal/ToneMapping",
         "label": "ToneMapping"
+      },
+      {
+        "type": "doc",
+        "id": "api/ThreeRenderMetal/WebGLCubeRenderTarget",
+        "label": "WebGLCubeRenderTarget"
+      },
+      {
+        "type": "doc",
+        "id": "api/ThreeRenderMetal/WebGLUtils",
+        "label": "WebGLUtils"
       }
     ]
   },

@@ -286,7 +286,7 @@ Snapshot: 836 upstream documentation pages from `docs/pages/*.html.md`.
 | HDRCubeTextureLoader | Addon class | planned | `ThreeLoaders` | `HDRCubeTextureLoader` | Addon loader not ported yet; planned for ThreeLoaders with native decoding. |
 | HDRLoader | Addon class | ported | `ThreeLoaders` | `HDRLoader` | Radiance RGBE parser with deprecated RGBELoader alias; standard -Y/+X orientation only. |
 | HTMLMesh | Addon class | not applicable | — | — | Browser/DOM/WebXR or external-dependency addon; not part of the Swift port. |
-| HTMLTexture | Core class | not applicable | — | — | No DOM elements or paint events; use CanvasTexture with Canvas2D or an ImageSource-backed texture. |
+| HTMLTexture | Core class | ported | `ThreeTextures` | `HTMLTexture` | Canvas-backed texture subclass with immediate upload and disabled mipmap generation. |
 | HalftonePass | Addon class | ported | `ThreePostprocessing` | `HalftonePass` | Pass ported in ThreePostprocessing. |
 | HeartCurve | Addon class | planned | `ThreeCurves` | `HeartCurve` | Addon not ported yet. |
 | HelixCurve | Addon class | planned | `ThreeCurves` | `HelixCurve` | Addon not ported yet. |
@@ -777,8 +777,8 @@ Snapshot: 836 upstream documentation pages from `docs/pages/*.html.md`.
 | WaterMesh | Addon class | planned | `ThreeObjects` | `WaterMesh` | Addon not ported yet. |
 | WebGL | Addon class | not applicable | — | — | Browser/DOM/WebXR or external-dependency addon; not part of the Swift port. |
 | WebGL3DRenderTarget | Core class | partial | `ThreeCore` | `RenderTarget3D` | RenderTarget3D descriptor is ported and tested; MetalRenderTarget has no 3D attachment yet. |
-| WebGLArrayRenderTarget | Core class | planned | `ThreeCore` | `RenderTarget` | Array render target descriptor and GPU attachments are not ported. |
-| WebGLCubeRenderTarget | Core class | partial | `ThreeRenderMetal` | `MetalCubeRenderTarget` | Cube target GPU attachments are represented by MetalCubeRenderTarget; the WebGLCubeRenderTarget class itself is not exposed. |
+| WebGLArrayRenderTarget | Core class | ported | `ThreeCore` | `WebGLArrayRenderTarget` | Array render target descriptor with depth, array attachments, and clone. |
+| WebGLCubeRenderTarget | Core class | ported | `ThreeRenderMetal` | `WebGLCubeRenderTarget` | Cube target surface with six-face cube texture, equirectangular PMREM conversion, clear, and dispose; GPU attachments use MetalCubeRenderTarget. |
 | WebGLNodesHandler | Addon class | planned | `ThreeNodes` | `WebGLNodesHandler` | Node/TSL addon; not ported yet. |
 | WebGLRenderTarget | Core class | partial | `ThreeCore / ThreeRenderMetal` | `RenderTarget / MetalRenderTarget` | Descriptor and 2D color/depth target ported; MSAA, stencil, cube/3D/array attachments, partial reads, and mip-level/face selection are deferred. |
 | WebGLRenderer | Core class | partial | `ThreeRenderMetal` | `MetalRenderer` | Metal-only renderer; scene slice renders single-material and instanced/batched meshes, lines, points, sprites, lights, directional/spot/point shadows, PMREM environments, tone mapping, MSAA render targets, and built-in material feature maps. Multi-material groups, skinning, morph targets, stencil, and browser WebGL APIs remain deferred or mapped to MetalCanvas. |
@@ -871,7 +871,7 @@ Snapshot: 836 upstream documentation pages from `docs/pages/*.html.md`.
 | module-Text2D | Addon module | not applicable | — | — | Browser/DOM/WebXR or external-dependency addon; not part of the Swift port. |
 | module-TriangleBlurShader | Addon module | planned | `ThreePostprocessing` | `TriangleBlurShader` | GLSL shader addon; not ported; ThreeShaderTranspiler supports only a small subset. |
 | module-UVsDebug | Addon module | planned | `ThreeGeometries` | `UVsDebug` | Example utility module addon; not ported yet. |
-| module-UniformsUtils | Module | planned | `ThreeMaterials` | `UniformsUtils` | GLSL uniform clone/merge helpers are replaced by private ShaderMaterial copy logic; not exposed as a utility module. |
+| module-UniformsUtils | Module | ported | `ThreeCore` | `UniformsUtils` | Deep-copy, merge, and uniforms-group clone helpers over `Uniform` values. |
 | module-UnpackDepthRGBAShader | Addon module | planned | `ThreePostprocessing` | `UnpackDepthRGBAShader` | GLSL shader addon; not ported; ThreeShaderTranspiler supports only a small subset. |
 | module-VelocityShader | Addon module | planned | `ThreePostprocessing` | `VelocityShader` | GLSL shader addon; not ported; ThreeShaderTranspiler supports only a small subset. |
 | module-VerticalBlurShader | Addon module | planned | `ThreePostprocessing` | `VerticalBlurShader` | GLSL shader addon; not ported; ThreeShaderTranspiler supports only a small subset. |
