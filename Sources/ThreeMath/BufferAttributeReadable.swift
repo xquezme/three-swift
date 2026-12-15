@@ -1,0 +1,24 @@
+/// A source of vector components for `fromBufferAttribute(_:_:)` methods.
+///
+/// The concrete `BufferAttribute` in ThreeCore conforms to this protocol. Math types accept any conforming source so they stay independent of the scene modules.
+///
+/// ```js
+/// const v = new THREE.Vector3();
+/// v.fromBufferAttribute( attribute, 1 );
+/// ```
+///
+/// ```swift
+/// var v = Vector3()
+/// v.fromBufferAttribute(attribute, 1)
+/// ```
+public protocol BufferAttributeReadable {
+    var count: Int { get }
+    func getX(_ index: Int) -> Float
+    func getY(_ index: Int) -> Float
+    func getZ(_ index: Int) -> Float
+    func getW(_ index: Int) -> Float
+}
+
+public extension BufferAttributeReadable {
+    var count: Int { 0 }
+}
