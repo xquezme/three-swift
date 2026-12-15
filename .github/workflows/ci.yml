@@ -1,0 +1,34 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-test:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - name: Show Xcode version
+        run: xcodebuild -version
+      - name: Build
+        run: make build
+      - name: Test
+        run: make test
+        env:
+          THREE_SWIFT_REQUIRE_METAL: "1"
+      - name: Checks
+        run: make check
+  ios-build:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - name: Show Xcode version
+        run: xcodebuild -version
+      - name: Build for iOS
+        run: make ios-build
+      - name: Build for iOS Simulator
+        run: make ios-sim-build
+      - name: Build tests for iOS Simulator
+        run: make ios-build-for-testing
