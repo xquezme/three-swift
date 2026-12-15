@@ -1,0 +1,112 @@
+---
+title: "ThreeCore"
+sidebar_label: "ThreeCore"
+description: "Public API reference for the ThreeCore module."
+---
+
+Public API reference for `ThreeCore`. Core primitives, scene-graph base classes, buffer attributes, render targets, and loader base types.
+
+## Types
+
+- [`AbortController`](AbortController.md) — A controller that can abort loader requests.
+- [`AbortSignal`](AbortSignal.md) — A cancellation signal for loader requests.
+- [`BufferAttribute`](BufferAttribute.md) — Stores typed array data for a geometry attribute, such as vertex positions,
+- [`Cache`](Cache.md) — A global caching system used by loaders.
+- [`Clock`](Clock.md) — A clock that tracks elapsed time and frame deltas in seconds.
+- [`Controls`](Controls.md) — Abstract base class for controls.
+- [`Event`](Event.md) — An event dispatched through EventDispatcher.
+- [`EventDispatcher`](EventDispatcher.md) — A base class that allows event objects to be dispatched on objects.
+- [`EventListener`](EventListener.md) — A listener registered with an EventDispatcher.
+- [`Float16BufferAttribute`](Float16BufferAttribute.md) — Convenience attribute backed by 16-bit half-float storage encoded as UInt16.
+- [`Float32BufferAttribute`](Float32BufferAttribute.md) — Convenience attribute backed by 32-bit float storage.
+- [`GLBufferAttribute`](GLBufferAttribute.md) — A buffer attribute with externally managed GPU buffer state.
+- [`InstancedBufferAttribute`](InstancedBufferAttribute.md) — An instanced version of a buffer attribute.
+- [`InstancedInterleavedBuffer`](InstancedInterleavedBuffer.md) — An instanced version of an interleaved buffer.
+- [`Int16BufferAttribute`](Int16BufferAttribute.md) — Convenience attribute backed by 16-bit signed integer storage.
+- [`Int32BufferAttribute`](Int32BufferAttribute.md) — Convenience attribute backed by 32-bit signed integer storage.
+- [`Int8BufferAttribute`](Int8BufferAttribute.md) — Convenience attribute backed by 8-bit signed integer storage.
+- [`InterleavedBuffer`](InterleavedBuffer.md) — A buffer that packs multiple attributes into a single shared array.
+- [`InterleavedBufferAttribute`](InterleavedBufferAttribute.md) — An attribute view into an InterleavedBuffer.
+- [`Layers`](Layers.md) — A layers object assigns an object to one or more of 32 layers numbered
+- [`Loader`](Loader.md) — Abstract base class for asset loaders.
+- [`LoadingManager`](LoadingManager.md) — Tracks loaded and pending resources for loaders.
+- [`Object3D`](Object3D.md) — The base class for most objects in a 3D scene.
+- [`RaycastFace`](RaycastFace.md) — A face payload attached to a raycast intersection.
+- [`Raycaster`](Raycaster.md) — A helper for raycasting against scene objects.
+- [`RaycasterCamera`](RaycasterCamera.md) — A camera usable by Raycaster.setFromCamera(_:_:).
+- [`RaycasterXRController`](RaycasterXRController.md) — A controller usable by Raycaster.setFromXRController(_:).
+- [`RenderTarget`](RenderTarget.md) — A buffer where the GPU draws pixels for an offscreen render pass.
+- [`RenderTarget3D`](RenderTarget3D.md) — A 3D render target backed by 3D textures.
+- [`RenderTargetTexture`](RenderTargetTexture.md) — A lightweight texture descriptor owned by a RenderTarget.
+- [`TextureDataType`](TextureDataType.md) — The data type of texel components.
+- [`TextureFilter`](TextureFilter.md) — The texture magnification and minification filter.
+- [`TextureFormat`](TextureFormat.md) — The pixel format of texture data.
+- [`TextureMapping`](TextureMapping.md) — The mapping applied when sampling a texture.
+- [`TextureWrapping`](TextureWrapping.md) — The texture coordinate wrapping mode.
+- [`Timer`](Timer.md) — A timer with explicit update and query methods.
+- [`TypedArray`](TypedArray.md) — A typed numeric array used by buffer attributes and interleaved buffers.
+- [`TypedArrayBuffer`](TypedArrayBuffer.md) — Shared byte storage backing one or more TypedArray views.
+- [`Uint16BufferAttribute`](Uint16BufferAttribute.md) — Convenience attribute backed by 16-bit unsigned integer storage.
+- [`Uint32BufferAttribute`](Uint32BufferAttribute.md) — Convenience attribute backed by 32-bit unsigned integer storage.
+- [`Uint8BufferAttribute`](Uint8BufferAttribute.md) — Convenience attribute backed by 8-bit unsigned integer storage.
+- [`Uint8ClampedBufferAttribute`](Uint8ClampedBufferAttribute.md) — Convenience attribute backed by 8-bit clamped unsigned integer storage.
+- [`Uniform`](Uniform.md) — A global shader uniform value.
+- [`UniformValue`](UniformValue.md) — A value that can be cloned when a Uniform is cloned.
+- [`UniformsGroup`](UniformsGroup.md) — A group of uniforms that the renderer processes as a single uniform block.
+- [`UpdateRange`](UpdateRange.md) — A range of components to update on the GPU.
+- [`Usage`](Usage.md) — The intended usage pattern of a GPU data store.
+
+## Top-level Declarations
+
+- `AlphaFormat` (let) — Alpha-only texture format.
+- `ByteType` (let) — Signed 8-bit integer component type.
+- `ClampToEdgeWrapping` (let) — Clamps texture coordinates to the edge of the texture.
+- `CubeReflectionMapping` (let) — Cube reflection mapping.
+- `CubeRefractionMapping` (let) — Cube refraction mapping.
+- `DefaultLoadingManager` (let) — The global default loading manager.
+- `DepthFormat` (let) — Depth-only texture format.
+- `DepthStencilFormat` (let) — Combined depth/stencil texture format.
+- `DynamicCopyUsage` (let) — The data is set often and copied many times.
+- `DynamicDrawUsage` (let) — The data is set often and used many times.
+- `DynamicReadUsage` (let) — The data is set often and read many times.
+- `EquirectangularReflectionMapping` (let) — Equirectangular reflection mapping.
+- `EquirectangularRefractionMapping` (let) — Equirectangular refraction mapping.
+- `FloatType` (let) — 32-bit floating point component type.
+- `HalfFloatType` (let) — 16-bit floating point component type.
+- `IntType` (let) — Signed 32-bit integer component type.
+- `LinearFilter` (let) — The linear texture filter.
+- `LinearMipmapLinearFilter` (let) — The linear filter with linear mipmap filtering.
+- `LinearMipmapNearestFilter` (let) — The linear filter with nearest mipmap filtering.
+- `MirroredRepeatWrapping` (let) — Mirrors and repeats the texture across the coordinate range.
+- `NearestFilter` (let) — The nearest-neighbor texture filter.
+- `NearestMipmapLinearFilter` (let) — The nearest-neighbor filter with linear mipmap filtering.
+- `NearestMipmapNearestFilter` (let) — The nearest-neighbor filter with nearest mipmap filtering.
+- `RGBAFormat` (let) — Four-channel RGBA texture format.
+- `RGBAIntegerFormat` (let) — Four-channel integer RGBA texture format.
+- `RGBA_PVRTC_2BPPV1_Format` (let) — RGBA PVRTC 2-bit-per-pixel texture format.
+- `RGBA_PVRTC_4BPPV1_Format` (let) — RGBA PVRTC 4-bit-per-pixel texture format.
+- `RGBFormat` (let) — Three-channel red/green/blue texture format.
+- `RGBIntegerFormat` (let) — Three-channel integer texture format.
+- `RGB_PVRTC_2BPPV1_Format` (let) — RGB PVRTC 2-bit-per-pixel texture format.
+- `RGB_PVRTC_4BPPV1_Format` (let) — RGB PVRTC 4-bit-per-pixel texture format.
+- `RGFormat` (let) — Two-channel red/green texture format.
+- `RGIntegerFormat` (let) — Two-channel integer red/green texture format.
+- `RedFormat` (let) — Red-only texture format.
+- `RedIntegerFormat` (let) — Red integer texture format.
+- `RepeatWrapping` (let) — Repeats the texture across the coordinate range.
+- `ShortType` (let) — Signed 16-bit integer component type.
+- `StaticCopyUsage` (let) — The data is set once and copied many times.
+- `StaticDrawUsage` (let) — The data is set once and used many times.
+- `StaticReadUsage` (let) — The data is set once and read many times.
+- `StreamCopyUsage` (let) — The data is set once and copied a few times.
+- `StreamDrawUsage` (let) — The data is set once and used a few times.
+- `StreamReadUsage` (let) — The data is set once and read a few times.
+- `UVMapping` (let) — Default UV mapping.
+- `UnsignedByteType` (let) — Unsigned 8-bit integer component type.
+- `UnsignedInt101111Type` (let) — Packed 1/10/11/11 unsigned integer type.
+- `UnsignedInt248Type` (let) — Packed 24-bit unsigned integer type.
+- `UnsignedInt5999Type` (let) — Packed 5/9/9 unsigned integer type.
+- `UnsignedIntType` (let) — Unsigned 32-bit integer component type.
+- `UnsignedShort4444Type` (let) — Packed 4/4/4/4 unsigned short type.
+- `UnsignedShort5551Type` (let) — Packed 5/5/5/1 unsigned short type.
+- `UnsignedShortType` (let) — Unsigned 16-bit integer component type.
