@@ -1,0 +1,70 @@
+import CoreGraphics
+import Foundation
+@_spi(ThreeSwiftInternal) import ThreeCore
+import ThreeMacros
+@_spi(ThreeSwiftInternal) import ThreeMath
+
+/// A geometry for a cone.
+///
+/// ```js
+/// const geometry = new THREE.ConeGeometry( 5, 20, 32 );
+/// const material = new THREE.MeshBasicMaterial( { color: 0xffff00 } );
+/// const cone = new THREE.Mesh( geometry, material );
+/// scene.add( cone );
+/// ```
+///
+/// ```swift
+/// let geometry = ConeGeometry(5, 20, 32)
+/// geometry.computeBoundingBox()
+/// ```
+@ThreeFlag("isConeGeometry")
+public final class ConeGeometry: CylinderGeometry {
+    public init(
+        _ radius: Float = 1,
+        _ height: Float = 1,
+        _ radialSegments: Float = 32,
+        _ heightSegments: Float = 1,
+        _ openEnded: Bool = false,
+        _ thetaStart: Float = 0,
+        _ thetaLength: Float = .pi * 2,
+    ) {
+        super.init(
+            0,
+            radius,
+            height,
+            radialSegments,
+            heightSegments,
+            openEnded,
+            thetaStart,
+            thetaLength,
+        )
+        type = .coneGeometry
+        parameters = Parameters(
+            radiusTop: 0,
+            radiusBottom: radius,
+            height: height,
+            radialSegments: radialSegments,
+            heightSegments: heightSegments,
+            openEnded: openEnded,
+            thetaStart: thetaStart,
+            thetaLength: thetaLength,
+        )
+    }
+
+    public override func clone() -> ConeGeometry {
+        let cloned = ConeGeometry()
+        return cloned.copy(self)
+    }
+
+    override var parameterValues: [String: Any]? {
+        [
+            "radius": parameters.radius,
+            "height": parameters.height,
+            "radialSegments": parameters.radialSegments,
+            "heightSegments": parameters.heightSegments,
+            "openEnded": parameters.openEnded,
+            "thetaStart": parameters.thetaStart,
+            "thetaLength": parameters.thetaLength,
+        ]
+    }
+}

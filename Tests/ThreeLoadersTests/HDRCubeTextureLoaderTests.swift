@@ -1,0 +1,18 @@
+import Testing
+@_spi(ThreeSwiftInternal) import ThreeCore
+import ThreeLoaders
+@_spi(ThreeSwiftInternal) import ThreeMath
+import ThreeTextures
+
+@MainActor
+@Suite("HDRCubeTextureLoader")
+struct HDRCubeTextureLoaderTests {
+    @Test("Defaults to half-float texture data")
+    func defaultsToHalfFloat() {
+        let loader = HDRCubeTextureLoader()
+        #expect(loader.type == HalfFloatType)
+        loader.setDataType(FloatType)
+        #expect(loader.type == FloatType)
+        #expect(loader.hdrLoader.type == FloatType)
+    }
+}

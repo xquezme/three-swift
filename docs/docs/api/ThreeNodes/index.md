@@ -1,0 +1,168 @@
+---
+title: "ThreeNodes"
+sidebar_label: "ThreeNodes"
+description: "Public API reference for the ThreeNodes module."
+---
+
+Public API reference for `ThreeNodes`. Node graph, TSL authoring, and node materials following the Three.js node system API.
+
+## Types
+
+- [`AnaglyphAlgorithm`](AnaglyphAlgorithm.md) — Anaglyph algorithm types for stereo anaglyph display.
+- [`AnaglyphColorMode`](AnaglyphColorMode.md) — Anaglyph color modes for stereo anaglyph display.
+- [`ArrayElementNode`](ArrayElementNode.md) — Accesses one element of an array-like node.
+- [`ArrayNode`](ArrayNode.md) — Represents a shader array of node values.
+- [`AssignNode`](AssignNode.md) — Assigns a source node value to a target node.
+- [`AtomicFunctionNode`](AtomicFunctionNode.md) — Represents an atomic operation on a storage or workgroup buffer element.
+- [`AtomicMethod`](AtomicMethod.md) — An atomic operation on a storage or workgroup buffer element.
+- [`AttributeNode`](AttributeNode.md) — A named vertex attribute consumed by the node graph.
+- [`BarrierNode`](BarrierNode.md) — Represents a compute control barrier.
+- [`BitcastNode`](BitcastNode.md) — Reinterprets the bit representation of a value as another type.
+- [`BitcountNode`](BitcountNode.md) — Counts the bits of an integer value.
+- [`BoolNode`](BoolNode.md) — A node holding a boolean constant.
+- [`BufferAttributeNode`](BufferAttributeNode.md) — A vertex attribute node that supplies geometry attribute data during a node build.
+- [`BypassNode`](BypassNode.md) — A node that carries out a side-effect node before evaluating another.
+- [`CameraNode`](CameraNode.md) — Reads camera properties and matrices.
+- [`CodeNode`](CodeNode.md) — A node holding native code registered with the shader.
+- [`ColorNode`](ColorNode.md) — A node holding a color constant.
+- [`Compatibility`](Compatibility.md) — Compatibility capabilities queried through NodesHandler.hasCompatibility(_:).
+- [`ComputeBindingDescription`](ComputeBindingDescription.md) — A storage buffer or texture binding used by a compute program.
+- [`ComputeBuiltinName`](ComputeBuiltinName.md) — A compute-scope builtin value exposed by the current dispatch.
+- [`ComputeBuiltinNode`](ComputeBuiltinNode.md) — A compute-scope builtin value exposed by the current dispatch.
+- [`ComputeCPUExecutor`](ComputeCPUExecutor.md) — CPU reference interpreter for compute node graphs.
+- [`ComputeNode`](ComputeNode.md) — Represents a compute shader node.
+- [`ComputeNodeError`](ComputeNodeError.md) — Errors raised while building or executing a compute node.
+- [`ComputeScope`](ComputeScope.md) — An address space scope used by compute nodes.
+- [`ConditionalNode`](ConditionalNode.md) — Selects one of two values based on a condition.
+- [`ConstNode`](ConstNode.md) — A constant value embedded directly into generated shader code.
+- [`ContextNode`](ContextNode.md) — Overrides builder context while evaluating a wrapped node.
+- [`ConvertNode`](ConvertNode.md) — Converts a node to another node type.
+- [`DiscardNode`](DiscardNode.md) — Discards the current fragment.
+- [`ExpressionNode`](ExpressionNode.md) — Emits a raw shader expression from generated code.
+- [`FloatNode`](FloatNode.md) — A node holding a single-precision float constant.
+- [`FrontFacingNode`](FrontFacingNode.md) — Reads whether the current fragment is front-facing.
+- [`FunctionCallNode`](FunctionCallNode.md) — Invokes a FunctionNode.
+- [`FunctionNode`](FunctionNode.md) — A user-defined shader function built from nodes.
+- [`IfNode`](IfNode.md) — Generates an if/else statement block.
+- [`IndexNode`](IndexNode.md) — Index values exposed by the shader stage.
+- [`InputNode`](InputNode.md) — Base class for nodes that hold a Swift input value.
+- [`IntNode`](IntNode.md) — A node holding an integer constant.
+- [`LoopNode`](LoopNode.md) — Generates a for loop statement.
+- [`MaterialReferenceNode`](MaterialReferenceNode.md) — References a material property as a uniform value.
+- [`MathNode`](MathNode.md) — Applies a built-in shader math function to nodes.
+- [`Matrix2Node`](Matrix2Node.md) — A node holding a two-by-two matrix constant.
+- [`Matrix3Node`](Matrix3Node.md) — A 3x3 matrix constant node.
+- [`Matrix4Node`](Matrix4Node.md) — A 4x4 matrix constant node.
+- [`MemberNode`](MemberNode.md) — Accesses a named member of a structure node.
+- [`MeshBasicNodeMaterial`](MeshBasicNodeMaterial.md) — A node material that renders an unlit diffuse color with optional texture map.
+- [`ModelNode`](ModelNode.md) — Reads model matrices and derived values.
+- [`Node`](Node.md) — Base class for all nodes in a node graph.
+- [`NodeAccess`](NodeAccess.md) — Storage access qualifiers, reserved for compute and storage nodes.
+- [`NodeAttribute`](NodeAttribute.md) — Describes a vertex attribute consumed by a shader.
+- [`NodeBufferAttribute`](NodeBufferAttribute.md) — An attribute added to a geometry by a node build.
+- [`NodeBuildStage`](NodeBuildStage.md) — The build stage currently processed by a node builder.
+- [`NodeBuilder`](NodeBuilder.md) — Base node builder that lowers a node graph into Metal Shading Language.
+- [`NodeBuilderContext`](NodeBuilderContext.md) — Builder context callbacks used by node materials.
+- [`NodeBuilderUniform`](NodeBuilderUniform.md) — A uniform entry produced by a native node build.
+- [`NodeBuilderUniformGroup`](NodeBuilderUniformGroup.md) — A grouped uniform block produced by a node build.
+- [`NodeBuilderUniforms`](NodeBuilderUniforms.md) — Stage-separated uniforms collected by a node builder.
+- [`NodeBuiltinUniforms`](NodeBuiltinUniforms.md) — Built-in matrix and camera values supplied by the renderer.
+- [`NodeCache`](NodeCache.md) — Internal cache for data associated with nodes during a build.
+- [`NodeCachedProgram`](NodeCachedProgram.md) — A cached native node program entry.
+- [`NodeCode`](NodeCode.md) — Injected native shader code registered with a node builder.
+- [`NodeComputeProgram`](NodeComputeProgram.md) — The generated Metal shader program for a compute node.
+- [`NodeComputeScheduler`](NodeComputeScheduler.md) — A renderer that can dispatch a compute node during a render frame.
+- [`NodeComputeStorageBufferBinding`](NodeComputeStorageBufferBinding.md) — A storage buffer binding in a generated compute program.
+- [`NodeComputeStorageTextureBinding`](NodeComputeStorageTextureBinding.md) — A storage texture binding in a generated compute program.
+- [`NodeEnvironmentNode`](NodeEnvironmentNode.md) — An environment texture node selected from the scene environment.
+- [`NodeError`](NodeError.md) — Errors raised while building a node graph.
+- [`NodeFogNode`](NodeFogNode.md) — Fog metadata extracted from a scene fog object.
+- [`NodeFrame`](NodeFrame.md) — Tracks frame timing and update scheduling for node graphs.
+- [`NodeFunction`](NodeFunction.md) — Base class for native node functions.
+- [`NodeFunctionInput`](NodeFunctionInput.md) — Describes an input of a node function.
+- [`NodeLibrary`](NodeLibrary.md) — Maps standard material and tone-mapping types to node implementations.
+- [`NodeLightInfo`](NodeLightInfo.md) — A light description extracted from an Object3D light.
+- [`NodeLightsNode`](NodeLightsNode.md) — A native lights node that packs visible lights into uniform nodes and shading expressions.
+- [`NodeMaterial`](NodeMaterial.md) — A material whose shading is authored as a node graph.
+- [`NodeMaterialInstance`](NodeMaterialInstance.md) — A material instance that reuses the shader of a node material with its own properties.
+- [`NodeMaterialInstanceError`](NodeMaterialInstanceError.md) — An error raised by NodeMaterialInstance.
+- [`NodeMaterialObserver`](NodeMaterialObserver.md) — Monitors node material and render state for render object refreshes.
+- [`NodeMaterialOutputNode`](NodeMaterialOutputNode.md) — The material output node that composes fog, output callback, tone mapping, and color space.
+- [`NodeMaterialProperties`](NodeMaterialProperties.md) — Native material properties populated by NodesHandler.onUpdateProgram(material:program:materialProperties:).
+- [`NodeOutputNode`](NodeOutputNode.md) — A node that applies tone mapping and output color-space conversion in native MSL.
+- [`NodePMREMNode`](NodePMREMNode.md) — A native PMREM environment node state managed by the renderer.
+- [`NodeParser`](NodeParser.md) — Parses node function source into a NodeFunction.
+- [`NodeProgram`](NodeProgram.md) — A native node program wrapper identified by a unique ID and cache key.
+- [`NodeRenderFrame`](NodeRenderFrame.md) — A render frame recorded by NodesHandler.renderStart(scene:camera:targetScene:).
+- [`NodeRenderer`](NodeRenderer.md) — The renderer surface used by NodesHandler.
+- [`NodeSceneContext`](NodeSceneContext.md) — Reusable scene nodes for fog, environment, and lights.
+- [`NodeShaderParameters`](NodeShaderParameters.md) — Native shader parameters populated by NodesHandler.updateShaderParameters(builder:parameters:).
+- [`NodeShaderProgram`](NodeShaderProgram.md) — The generated Metal shader program for a node material.
+- [`NodeShaderStage`](NodeShaderStage.md) — Possible shader stages for node builds.
+- [`NodeShadowNode`](NodeShadowNode.md) — A native shadow node state managed by the renderer shadow pass.
+- [`NodeTextureBinding`](NodeTextureBinding.md) — A texture and sampler binding produced by a node build.
+- [`NodeType`](NodeType.md) — Data type names used by the node system.
+- [`NodeUniform`](NodeUniform.md) — A uniform value registered by a node builder.
+- [`NodeUniformBinding`](NodeUniformBinding.md) — A uniform field binding produced by a node build.
+- [`NodeUniformField`](NodeUniformField.md) — A field in the generated Metal uniform structure.
+- [`NodeUniformLayout`](NodeUniformLayout.md) — Layout of a generated Metal uniform structure.
+- [`NodeUpdateType`](NodeUpdateType.md) — Update timing for a node's update callbacks.
+- [`NodeValueNode`](NodeValueNode.md) — A node value backed by an already-generated MSL snippet.
+- [`NodeVar`](NodeVar.md) — Describes a generated shader variable.
+- [`NodeVarying`](NodeVarying.md) — Describes an interpolated varying passed between stages.
+- [`NodeViewportFramebufferProvider`](NodeViewportFramebufferProvider.md) — The viewport framebuffer surface used by viewport texture nodes.
+- [`NodesHandler`](NodesHandler.md) — A compatibility adapter that builds and updates native node materials for the Metal renderer.
+- [`NormalNode`](NormalNode.md) — Reads the object normal in different coordinate spaces.
+- [`OperatorNode`](OperatorNode.md) — Applies a binary or unary language operator to nodes.
+- [`OutputStructNode`](OutputStructNode.md) — Packs multiple fragment outputs into an output structure.
+- [`PackFloatNode`](PackFloatNode.md) — Packs floating-point components of a vector into an unsigned 32-bit integer.
+- [`ParameterNode`](ParameterNode.md) — A placeholder variable supplied as a function parameter.
+- [`PositionNode`](PositionNode.md) — Reads the object position in different coordinate spaces.
+- [`PropertyNode`](PropertyNode.md) — A named property variable shared across the node graph.
+- [`RaymarchingBoxNode`](RaymarchingBoxNode.md) — A node graph that raymarches a unit box volume.
+- [`RaymarchingBoxSample`](RaymarchingBoxSample.md) — Step data passed to a RaymarchingBox(steps:_:) callback.
+- [`RotateNode`](RotateNode.md) — Applies a 2D or 3D rotation to a position node.
+- [`SplitNode`](SplitNode.md) — Extracts one or more components from a vector node.
+- [`StackNode`](StackNode.md) — Manages an ordered list of statement nodes.
+- [`StorageArrayElementNode`](StorageArrayElementNode.md) — Accesses one element of a storage buffer node.
+- [`StorageBufferAttribute`](StorageBufferAttribute.md) — Backing data for a storage buffer node.
+- [`StorageBufferNode`](StorageBufferNode.md) — A storage buffer used by compute nodes.
+- [`StorageTexture`](StorageTexture.md) — A texture that a compute shader reads or writes.
+- [`StorageTextureNode`](StorageTextureNode.md) — A texture node that loads from or stores to a storage texture.
+- [`StructNode`](StructNode.md) — Constructs a value of a generated structure type.
+- [`StructType`](StructType.md) — Describes a generated structure type.
+- [`StructTypeNode`](StructTypeNode.md) — Describes a structure layout used by StructNode.
+- [`SubBuildNode`](SubBuildNode.md) — Names a sub-build region for debugging and caching boundaries.
+- [`SubgroupFunctionNode`](SubgroupFunctionNode.md) — Represents a subgroup or warp intrinsic.
+- [`SubgroupMethod`](SubgroupMethod.md) — A subgroup or warp intrinsic.
+- [`TSL`](TSL.md) — Named TSL constants.
+- [`TempNode`](TempNode.md) — Base class for nodes that generate a default value when nothing else is set.
+- [`TextureNode`](TextureNode.md) — Samples a two-dimensional texture.
+- [`UIntNode`](UIntNode.md) — A node holding an unsigned integer constant.
+- [`UVNode`](UVNode.md) — Reads the primary texture coordinate attribute.
+- [`UniformGroupNode`](UniformGroupNode.md) — A group of uniform nodes that share update timing.
+- [`UniformGroups`](UniformGroups.md) — Shared uniform group definitions.
+- [`UniformNode`](UniformNode.md) — A uniform node whose value is packed into the material constant buffer.
+- [`UnpackFloatNode`](UnpackFloatNode.md) — Unpacks floating-point components of a vector from an unsigned 32-bit integer.
+- [`VarNode`](VarNode.md) — A node that declares its wrapped node in a shader variable.
+- [`VaryingNode`](VaryingNode.md) — A node whose value is interpolated between the vertex and fragment stages.
+- [`Vector2Node`](Vector2Node.md) — A two-component vector node built from a constant or component nodes.
+- [`Vector3Node`](Vector3Node.md) — A three-component vector node built from a constant or component nodes.
+- [`Vector4Node`](Vector4Node.md) — A four-component vector node built from a constant or component nodes.
+- [`VertexColorNode`](VertexColorNode.md) — An attribute node that reads the vertex color attribute.
+- [`ViewportDepthTextureNode`](ViewportDepthTextureNode.md) — A depth texture node that samples the depth of the current viewport.
+- [`ViewportTextureNode`](ViewportTextureNode.md) — A texture node that samples the contents of the current viewport.
+- [`WoodNodeMaterial`](WoodNodeMaterial.md) — A procedural node material with selectable wood genus and finish.
+- [`WoodPreset`](WoodPreset.md) — Typed parameters returned by GetWoodPreset.
+- [`WorkgroupInfoElementNode`](WorkgroupInfoElementNode.md) — Accesses one element of a workgroup array node.
+- [`WorkgroupInfoNode`](WorkgroupInfoNode.md) — A workgroup-scoped shared array used by compute nodes.
+
+## Top-level Declarations
+
+- `ENV_RAY_LENGTH` (let) — Sentinel ray length used for environment misses.
+- `ENV_RAY_LENGTH_THRESHOLD` (let) — Classification threshold for ENV_RAY_LENGTH.
+- `Finishes` (let) — Available procedural wood finishes.
+- `WoodGenuses` (let) — Available procedural wood genera.
+- `defaultBuildStages` (let) — Default build stages in execution order.
+- `defaultShaderStages` (let) — Default shader stages in execution order.
+- `vectorComponents` (let) — Vector component suffixes accepted by swizzles.
